@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+<a href="todo.html">To-Do</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart</a>
+</nav>
+
+<div class="toggle" onclick="toggleMode()">🌙</div>
+
+<script>
+function toggleMode(){
+  document.body.classList.toggle("dark");
+}
+</script>
+
+<div class="container">
+<h2>Your Cart</h2>
+
+<div id="cart"></div>
+
+<h3 id="total"></h3>
+
+<button onclick="clearCart()">Clear Cart</button>
+</div>
+
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let div = document.getElementById("cart");
+let total = 0;
+
+function showCart(){
+  div.innerHTML = "";
+  total = 0;
+
+  cart.forEach((p,i)=>{
+    total += p.price;
+
+    div.innerHTML += `
+    <div class="card">
+      <img src="${p.img}" width="100%">
+      <h3>${p.name}</h3>
+      <p>₹${p.price}</p>
+      <button onclick="removeItem(${i})">Remove</button>
+    </div>`;
+  });
+
+  document.getElementById("total").innerText = "Total: ₹" + total;
+}
+
+function removeItem(i){
+  cart.splice(i,1);
+  localStorage.setItem("cart", JSON.stringify(cart));
+  showCart();
+}
+
+function clearCart(){
+  localStorage.removeItem("cart");
+  cart = [];
+  showCart();
+}
+
+showCart();
+</script>
+
+</body>
+</html>

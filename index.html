@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+<a href="todo.html">To-Do</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart <span id="cartCount" class="cart-count">0</span></a>
+</nav>
+
+<div class="toggle" onclick="toggleMode()">🌙</div>
+
+<script>
+function toggleMode(){
+  document.body.classList.toggle("dark");
+}
+</script>
+
+<div class="slider">
+  <div class="slides">
+    <img src="https://picsum.photos/800/200?1">
+    <img src="https://picsum.photos/800/200?2">
+    <img src="https://picsum.photos/800/200?3">
+  </div>
+</div>
+
+<div class="container">
+  <h1>🚀 Build. Create. Innovate.</h1>
+  <p>Your one-stop portfolio with smart features</p>
+  <br>
+  <a href="projects.html"><button>View My Work</button></a>
+</div>
+
+
+
+</body>
+</html>

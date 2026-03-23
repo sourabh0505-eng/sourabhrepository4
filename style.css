@@ -1,0 +1,155 @@
+/* GOOGLE FONT */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #1f1c2c, #928dab);
+  margin: 0;
+  color: white;
+}
+
+/* NAVBAR */
+nav {
+  background: rgba(0,0,0,0.8);
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: #f1c40f;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white;
+}
+
+/* CONTAINER */
+.container {
+  padding: 40px;
+  text-align: center;
+}
+
+/* HERO */
+h1 {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 18px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  margin: 20px;
+  padding: 20px;
+  width: 260px;
+  border-radius: 20px;
+  display: inline-block;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+}
+
+/* BUTTON */
+button {
+  padding: 10px 15px;
+  background: #f1c40f;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d4ac0d;
+}
+
+/* INPUT */
+input, select {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  border: none;
+  width: 250px;
+}
+
+/* PRODUCT GRID */
+#products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* TODO */
+li {
+  background: rgba(255,255,255,0.1);
+  margin: 10px auto;
+  padding: 10px;
+  width: 300px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* DARK TOGGLE */
+.toggle {
+  position: fixed;
+  right: 20px;
+  top: 20px;
+  background: black;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* SLIDER */
+.slider {
+  width: 80%;
+  margin: auto;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.slides {
+  display: flex;
+  animation: slide 9s infinite;
+}
+
+.slides img {
+  width: 100%;
+}
+
+@keyframes slide {
+  0% {transform: translateX(0);}
+  33% {transform: translateX(-100%);}
+  66% {transform: translateX(-200%);}
+}
+
+/* CART BADGE */
+.cart-count {
+  background: red;
+  border-radius: 50%;
+  padding: 4px 8px;
+}
+
+/* IMAGE */
+img {
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+footer {
+  color: #aaa;
+  font-size: 14px;
+}

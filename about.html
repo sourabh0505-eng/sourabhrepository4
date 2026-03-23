@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+<a href="todo.html">To-Do</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart <span id="cartCount" class="cart-count">0</span></a>
+</nav>
+
+<div class="toggle" onclick="toggleMode()">🌙</div>
+
+<script>
+function toggleMode(){
+  document.body.classList.toggle("dark");
+}
+</script>
+<div class="container">
+<h2>About</h2>
+<p>I am a student learning web development.</p>
+</div>
+
+
+
+</body>
+
+</html>
